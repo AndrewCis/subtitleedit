@@ -1,0 +1,89 @@
+{
+  "jobName": "dialogue",
+  "results": {
+    "transcripts": [
+      {
+        "transcript": "Hola, Ana. \u00bfVienes?"
+      }
+    ],
+    "items": [
+      {
+        "id": 0,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "1.0",
+            "content": "Hola"
+          }
+        ],
+        "start_time": "0.30",
+        "end_time": "0.80"
+      },
+      {
+        "id": 1,
+        "type": "punctuation",
+        "alternatives": [
+          {
+            "confidence": "0.0",
+            "content": ","
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "1.0",
+            "content": "Ana"
+          }
+        ],
+        "start_time": "1.20",
+        "end_time": "1.60"
+      },
+      {
+        "id": 3,
+        "type": "punctuation",
+        "alternatives": [
+          {
+            "confidence": "0.0",
+            "content": "."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "type": "punctuation",
+        "alternatives": [
+          {
+            "confidence": "0.0",
+            "content": "\u00bf"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "1.0",
+            "content": "Vienes"
+          }
+        ],
+        "start_time": "2.40",
+        "end_time": "3.10"
+      },
+      {
+        "id": 6,
+        "type": "punctuation",
+        "alternatives": [
+          {
+            "confidence": "0.0",
+            "content": "?"
+          }
+        ]
+      }
+    ]
+  },
+  "status": "COMPLETED"
+}
